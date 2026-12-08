@@ -60,7 +60,7 @@
     "tailwindcss-animate": "^1.0.7",
     "winston": "^3.15.0",
     "y-websocket": "^2.0.4",
-    "zod": "^3.23.8"
+    "zod": "^4.6.6"
   },
   "engines": {
     "node": ">=18"
