@@ -29,7 +29,7 @@
     "@uiw/react-markdown-editor": "^6.1.2",
     "@vercel/otel": "1.10.0",
     "antd": "^5.21.6",
-    "axios": "^1.7.7",
+    "axios": "^1.23.0",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.0.0",
     "formidable": "^3.5.2",
